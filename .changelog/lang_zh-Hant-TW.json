@@ -5,6 +5,12 @@
   "changelog_label_improvement": "優化",
   "changelog_label_dependency": "相依性",
   "$data": {
+    "v1.1.2": {
+      "released_date": "2026/12/03",
+      "fix": [
+        "外掛跟隨 AutoJs6, 而 AutoJs6 的夜間模式設為跟隨系統時, 系統切換深淺色之後的第一次冷啟動, 啟動畫面仍按切換前的深淺色顯示, 開啟後再跳成正確的外觀. 現在啟動畫面會隨系統一起改變 (Android 12 以上)"
+      ]
+    },
     "v1.1.1": {
       "released_date": "2026/12/01",
       "fix": [

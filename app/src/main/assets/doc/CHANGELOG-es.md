@@ -4,6 +4,12 @@
 
 ******
 
+# v1.1.2
+
+###### 2026/12/03
+
+* `Corrección` Cuando el complemento sigue a AutoJs6 y el modo nocturno de AutoJs6 está configurado para seguir al sistema, el primer arranque en frío después de que el sistema cambiara entre claro y oscuro todavía mostraba la pantalla de inicio con el modo anterior y luego saltaba a la apariencia correcta. Ahora la pantalla de inicio cambia con el sistema (Android 12 y posteriores)
+
 # v1.1.1
 
 ###### 2026/12/01
