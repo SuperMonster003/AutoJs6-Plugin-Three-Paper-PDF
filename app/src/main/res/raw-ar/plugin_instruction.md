@@ -67,4 +67,4 @@ pdf.merge(["./a.pdf", "./b.pdf"], "./ab.pdf");
 
 على Android 14 والإصدارات الأقدم, لا يعرض العارض المدمج القيم المعبأة إلا بعد التسطيح, ولا تتأثر تطبيقات PDF الأخرى. ولرؤيتها في العارض, اختر "تسطيح الحقول" عند التعبئة.
 
-المرجع الكامل للسكربتات موجود في [وثائق AutoJs6 > PDF](https://docs.autojs6.com/#/pdf), والمعلومات الأخرى في [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF).
+المرجع الكامل للسكربتات موجود في [وثائق AutoJs6 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf), والمعلومات الأخرى في [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF).

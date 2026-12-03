@@ -77,7 +77,7 @@
   "text_matrix_explorer_label": "AutoJs6 檔案管理員選單",
   "text_matrix_explorer_v1_0": "6 項",
   "text_matrix_explorer_v1_1": "9 項 (另加壓縮, 加上浮水印, 產生可搜尋 PDF)",
-  "p_script_api_intro": "AutoJs6 指令碼透過全域模組 `pdf` (也可寫作 `$pdf`) 使用這些功能 (完整說明見 [AutoJs6 文件 > PDF](https://docs.autojs6.com/#/pdf))",
+  "p_script_api_intro": "AutoJs6 指令碼透過全域模組 `pdf` (也可寫作 `$pdf`) 使用這些功能 (完整說明見 [AutoJs6 文件 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf))",
   "p_script_api_node": "Node.js 與 Bun 中同名方法傳回 Promise (Bun 透過 `host.pdf` 使用)",
   "api_points": [
     "便利方法 `pdf.info` / `pdf.text` / `pdf.render` / `pdf.merge` / `pdf.split` / `pdf.fromImages` 等每次自行開啟與關閉文件; `pdf.open(path, options)` 傳回 `PdfDocument`, 多次操作共用一次開啟, 每個指令碼最多同時開啟 8 份文件.",
@@ -189,5 +189,5 @@
       "a": "在 Android 14 及更早版本上, 內建檢視器只有平面化後才會顯示填寫的值, 其他 PDF 應用程式不受影響. 需要在檢視器中查看時, 填寫時選擇 \"平面化欄位\"."
     }
   ],
-  "instruction_p_more": "完整的指令碼說明見 [AutoJs6 文件 > PDF](https://docs.autojs6.com/#/pdf), 其他資訊見 [專案主頁]({{ repo_url }})."
+  "instruction_p_more": "完整的指令碼說明見 [AutoJs6 文件 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf), 其他資訊見 [專案主頁]({{ repo_url }})."
 }

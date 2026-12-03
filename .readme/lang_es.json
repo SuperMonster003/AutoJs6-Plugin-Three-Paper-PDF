@@ -77,7 +77,7 @@
   "text_matrix_explorer_label": "Menú del gestor de archivos de AutoJs6",
   "text_matrix_explorer_v1_0": "6 acciones",
   "text_matrix_explorer_v1_1": "9 acciones (además: comprimir, añadir marca de agua, crear PDF con búsqueda de texto)",
-  "p_script_api_intro": "Los scripts de AutoJs6 usan estas funciones mediante el módulo global `pdf` (también disponible como `$pdf`; referencia completa en [Documentación de AutoJs6 > PDF](https://docs.autojs6.com/#/pdf))",
+  "p_script_api_intro": "Los scripts de AutoJs6 usan estas funciones mediante el módulo global `pdf` (también disponible como `$pdf`; referencia completa en [Documentación de AutoJs6 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf))",
   "p_script_api_node": "En Node.js y Bun, los métodos del mismo nombre devuelven Promises (Bun los usa mediante `host.pdf`)",
   "api_points": [
     "Los métodos prácticos como `pdf.info` / `pdf.text` / `pdf.render` / `pdf.merge` / `pdf.split` / `pdf.fromImages` abren y cierran el documento en cada llamada; `pdf.open(path, options)` devuelve un `PdfDocument` que comparte una sola apertura entre varias operaciones, con un máximo de 8 documentos abiertos por script.",
@@ -189,5 +189,5 @@
       "a": "En Android 14 y versiones anteriores, el visor integrado solo muestra los valores introducidos después de acoplarlos; las demás aplicaciones de PDF no se ven afectadas. Para verlos en el visor, elija \"Acoplar los campos\" al rellenar."
     }
   ],
-  "instruction_p_more": "La referencia completa de scripts está en [Documentación de AutoJs6 > PDF](https://docs.autojs6.com/#/pdf), y el resto de la información en la [página del proyecto]({{ repo_url }})."
+  "instruction_p_more": "La referencia completa de scripts está en [Documentación de AutoJs6 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf), y el resto de la información en la [página del proyecto]({{ repo_url }})."
 }

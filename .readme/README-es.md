@@ -115,7 +115,7 @@ Requisitos y funciones por versión:
 
 ******
 
-Los scripts de AutoJs6 usan estas funciones mediante el módulo global `pdf` (también disponible como `$pdf`; referencia completa en [Documentación de AutoJs6 > PDF](https://docs.autojs6.com/#/pdf)):
+Los scripts de AutoJs6 usan estas funciones mediante el módulo global `pdf` (también disponible como `$pdf`; referencia completa en [Documentación de AutoJs6 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf)):
 
 ```javascript
 let info = pdf.info("./book.pdf");

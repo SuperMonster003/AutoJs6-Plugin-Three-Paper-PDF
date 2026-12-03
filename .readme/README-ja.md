@@ -115,7 +115,7 @@
 
 ******
 
-AutoJs6 のスクリプトはグローバルモジュール `pdf` (`$pdf` とも書けます) からこれらの機能を使います (詳しくは [AutoJs6 ドキュメント > PDF](https://docs.autojs6.com/#/pdf) を参照):
+AutoJs6 のスクリプトはグローバルモジュール `pdf` (`$pdf` とも書けます) からこれらの機能を使います (詳しくは [AutoJs6 ドキュメント > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf) を参照):
 
 ```javascript
 let info = pdf.info("./book.pdf");

@@ -115,7 +115,7 @@
 
 ******
 
-AutoJs6 腳本透過全域模組 `pdf` (也可寫作 `$pdf`) 使用這些功能 (完整說明見 [AutoJs6 文件 > PDF](https://docs.autojs6.com/#/pdf)):
+AutoJs6 腳本透過全域模組 `pdf` (也可寫作 `$pdf`) 使用這些功能 (完整說明見 [AutoJs6 文件 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf)):
 
 ```javascript
 let info = pdf.info("./book.pdf");

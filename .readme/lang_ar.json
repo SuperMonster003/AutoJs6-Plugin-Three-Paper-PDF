@@ -77,7 +77,7 @@
   "text_matrix_explorer_label": "قائمة مدير ملفات AutoJs6",
   "text_matrix_explorer_v1_0": "6 إجراءات",
   "text_matrix_explorer_v1_1": "9 إجراءات (أُضيف الضغط وإضافة علامة مائية وإنشاء PDF قابل للبحث)",
-  "p_script_api_intro": "تستخدم سكربتات AutoJs6 هذه الميزات عبر الوحدة العامة `pdf` (ويمكن كتابتها أيضا `$pdf`; المرجع الكامل في [توثيق AutoJs6 > PDF](https://docs.autojs6.com/#/pdf))",
+  "p_script_api_intro": "تستخدم سكربتات AutoJs6 هذه الميزات عبر الوحدة العامة `pdf` (ويمكن كتابتها أيضا `$pdf`; المرجع الكامل في [توثيق AutoJs6 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf))",
   "p_script_api_node": "في Node.js و Bun تعيد الطرق التي تحمل الأسماء نفسها Promise (ويستخدمها Bun عبر `host.pdf`)",
   "api_points": [
     "تفتح الطرق المختصرة مثل `pdf.info` / `pdf.text` / `pdf.render` / `pdf.merge` / `pdf.split` / `pdf.fromImages` المستند وتغلقه في كل استدعاء; وتعيد `pdf.open(path, options)` كائن `PdfDocument` تتشارك فيه عدة عمليات فتحة واحدة, ويمكن لكل سكربت فتح 8 مستندات على الأكثر في وقت واحد.",
@@ -189,5 +189,5 @@
       "a": "على Android 14 والإصدارات الأقدم, لا يعرض العارض المدمج القيم المعبأة إلا بعد التسطيح, ولا تتأثر تطبيقات PDF الأخرى. ولرؤيتها في العارض, اختر \"تسطيح الحقول\" عند التعبئة."
     }
   ],
-  "instruction_p_more": "المرجع الكامل للسكربتات موجود في [وثائق AutoJs6 > PDF](https://docs.autojs6.com/#/pdf), والمعلومات الأخرى في [صفحة المشروع]({{ repo_url }})."
+  "instruction_p_more": "المرجع الكامل للسكربتات موجود في [وثائق AutoJs6 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf), والمعلومات الأخرى في [صفحة المشروع]({{ repo_url }})."
 }

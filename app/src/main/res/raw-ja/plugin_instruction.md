@@ -67,4 +67,4 @@ pdf.merge(["./a.pdf", "./b.pdf"], "./ab.pdf");
 
 Android 14 以前では, 内蔵のビューアーはフラット化した後でないと入力した値を表示しません. 他の PDF アプリには影響しません. ビューアーで確認したい場合は, 入力時に "フィールドをフラット化" を選んでください.
 
-スクリプトの完全な説明は [AutoJs6 ドキュメント > PDF](https://docs.autojs6.com/#/pdf), その他の情報は [プロジェクトページ](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF) を参照してください.
+スクリプトの完全な説明は [AutoJs6 ドキュメント > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf), その他の情報は [プロジェクトページ](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF) を参照してください.

@@ -67,4 +67,4 @@ pdf.merge(["./a.pdf", "./b.pdf"], "./ab.pdf");
 
 Android 14 이하에서는 내장 뷰어가 평면화한 뒤에만 작성한 값을 표시합니다. 다른 PDF 앱에는 영향이 없습니다. 뷰어에서 확인하려면 작성할 때 "필드 평면화"를 선택하세요.
 
-전체 스크립트 설명은 [AutoJs6 문서 > PDF](https://docs.autojs6.com/#/pdf), 그 밖의 정보는 [프로젝트 페이지](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF)를 참고하세요.
+전체 스크립트 설명은 [AutoJs6 문서 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf), 그 밖의 정보는 [프로젝트 페이지](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF)를 참고하세요.

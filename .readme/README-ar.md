@@ -115,7 +115,7 @@
 
 ******
 
-تستخدم سكربتات AutoJs6 هذه الميزات عبر الوحدة العامة `pdf` (ويمكن كتابتها أيضا `$pdf`; المرجع الكامل في [توثيق AutoJs6 > PDF](https://docs.autojs6.com/#/pdf)):
+تستخدم سكربتات AutoJs6 هذه الميزات عبر الوحدة العامة `pdf` (ويمكن كتابتها أيضا `$pdf`; المرجع الكامل في [توثيق AutoJs6 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf)):
 
 ```javascript
 let info = pdf.info("./book.pdf");

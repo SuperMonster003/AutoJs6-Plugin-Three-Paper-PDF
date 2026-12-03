@@ -115,7 +115,7 @@
 
 ******
 
-AutoJs6 脚本通过全局模块 `pdf` (也可写作 `$pdf`) 使用这些功能 (完整说明见 [AutoJs6 文档 > PDF](https://docs.autojs6.com/#/pdf)):
+AutoJs6 脚本通过全局模块 `pdf` (也可写作 `$pdf`) 使用这些功能 (完整说明见 [AutoJs6 文档 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf)):
 
 ```javascript
 let info = pdf.info("./book.pdf");

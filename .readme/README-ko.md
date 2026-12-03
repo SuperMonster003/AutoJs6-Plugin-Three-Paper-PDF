@@ -115,7 +115,7 @@
 
 ******
 
-AutoJs6 스크립트는 전역 모듈 `pdf` (`$pdf`로도 쓸 수 있음)로 이 기능을 사용합니다 (자세한 내용은 [AutoJs6 문서 > PDF](https://docs.autojs6.com/#/pdf) 참고):
+AutoJs6 스크립트는 전역 모듈 `pdf` (`$pdf`로도 쓸 수 있음)로 이 기능을 사용합니다 (자세한 내용은 [AutoJs6 문서 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf) 참고):
 
 ```javascript
 let info = pdf.info("./book.pdf");

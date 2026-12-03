@@ -67,4 +67,4 @@ After a file is deleted or moved, or its access grant is revoked, tapping the en
 
 On Android 14 and earlier, the built-in viewer shows filled-in values only after flattening; other PDF apps show them either way. To see them in the viewer, choose "Flatten fields" when filling in.
 
-See [AutoJs6 docs > PDF](https://docs.autojs6.com/#/pdf) for the complete script reference and the [project page](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF) for more information.
+See [AutoJs6 docs > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf) for the complete script reference and the [project page](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF) for more information.

@@ -77,7 +77,7 @@
   "text_matrix_explorer_label": "AutoJs6 のファイルマネージャーのメニュー",
   "text_matrix_explorer_v1_0": "6 項目",
   "text_matrix_explorer_v1_1": "9 項目 (圧縮, 透かしの追加, 検索可能な PDF の作成が追加)",
-  "p_script_api_intro": "AutoJs6 のスクリプトはグローバルモジュール `pdf` (`$pdf` とも書けます) からこれらの機能を使います (詳しくは [AutoJs6 ドキュメント > PDF](https://docs.autojs6.com/#/pdf) を参照)",
+  "p_script_api_intro": "AutoJs6 のスクリプトはグローバルモジュール `pdf` (`$pdf` とも書けます) からこれらの機能を使います (詳しくは [AutoJs6 ドキュメント > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf) を参照)",
   "p_script_api_node": "Node.js と Bun では同名のメソッドが Promise を返します (Bun は `host.pdf` から使います)",
   "api_points": [
     "`pdf.info` / `pdf.text` / `pdf.render` / `pdf.merge` / `pdf.split` / `pdf.fromImages` などの簡易メソッドは呼び出しごとに文書を開いて閉じます. `pdf.open(path, options)` は `PdfDocument` を返し, 複数の操作で 1 回のオープンを共有します. 1 つのスクリプトで同時に開ける文書は最大 8 つです.",
@@ -189,5 +189,5 @@
       "a": "Android 14 以前では, 内蔵のビューアーはフラット化した後でないと入力した値を表示しません. 他の PDF アプリには影響しません. ビューアーで確認したい場合は, 入力時に \"フィールドをフラット化\" を選んでください."
     }
   ],
-  "instruction_p_more": "スクリプトの完全な説明は [AutoJs6 ドキュメント > PDF](https://docs.autojs6.com/#/pdf), その他の情報は [プロジェクトページ]({{ repo_url }}) を参照してください."
+  "instruction_p_more": "スクリプトの完全な説明は [AutoJs6 ドキュメント > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf), その他の情報は [プロジェクトページ]({{ repo_url }}) を参照してください."
 }

@@ -67,4 +67,4 @@ Lorsqu'un fichier a été supprimé ou déplacé, ou que son autorisation d'acc�
 
 Sous Android 14 et versions antérieures, la visionneuse intégrée n'affiche les valeurs saisies qu'après aplatissement; les autres applications PDF ne sont pas concernées. Pour les voir dans la visionneuse, choisissez "Aplatir les champs" lors du remplissage.
 
-La référence complète des scripts se trouve dans [Documentation AutoJs6 > PDF](https://docs.autojs6.com/#/pdf), et les autres informations sur la [page du projet](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF).
+La référence complète des scripts se trouve dans [Documentation AutoJs6 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf), et les autres informations sur la [page du projet](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF).

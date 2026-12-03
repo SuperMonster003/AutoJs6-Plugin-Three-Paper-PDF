@@ -77,7 +77,7 @@
   "text_matrix_explorer_label": "AutoJs6 文件管理器菜单",
   "text_matrix_explorer_v1_0": "6 项",
   "text_matrix_explorer_v1_1": "9 项 (另加压缩, 添加水印, 生成可搜索 PDF)",
-  "p_script_api_intro": "AutoJs6 脚本通过全局模块 `pdf` (也可写作 `$pdf`) 使用这些功能 (完整说明见 [AutoJs6 文档 > PDF](https://docs.autojs6.com/#/pdf))",
+  "p_script_api_intro": "AutoJs6 脚本通过全局模块 `pdf` (也可写作 `$pdf`) 使用这些功能 (完整说明见 [AutoJs6 文档 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf))",
   "p_script_api_node": "Node.js 与 Bun 中同名方法返回 Promise (Bun 通过 `host.pdf` 使用)",
   "api_points": [
     "便捷方法 `pdf.info` / `pdf.text` / `pdf.render` / `pdf.merge` / `pdf.split` / `pdf.fromImages` 等每次自行打开与关闭文档; `pdf.open(path, options)` 返回 `PdfDocument`, 多次操作共用一次打开, 每个脚本最多同时打开 8 个文档.",
@@ -189,5 +189,5 @@
       "a": "在 Android 14 及以下的系统上, 内置查看器只有拼合后才会显示填写的值, 其他 PDF 应用不受影响. 需要在查看器中查看时, 填写时选择 \"拼合字段\"."
     }
   ],
-  "instruction_p_more": "完整的脚本说明见 [AutoJs6 文档 > PDF](https://docs.autojs6.com/#/pdf), 其他信息见 [项目主页]({{ repo_url }})."
+  "instruction_p_more": "完整的脚本说明见 [AutoJs6 文档 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf), 其他信息见 [项目主页]({{ repo_url }})."
 }

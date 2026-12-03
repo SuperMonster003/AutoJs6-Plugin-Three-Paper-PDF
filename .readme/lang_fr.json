@@ -77,7 +77,7 @@
   "text_matrix_explorer_label": "Menu du gestionnaire de fichiers d'AutoJs6",
   "text_matrix_explorer_v1_0": "6 actions",
   "text_matrix_explorer_v1_1": "9 actions (en plus: compresser, ajouter un filigrane, créer un PDF interrogeable)",
-  "p_script_api_intro": "Les scripts AutoJs6 utilisent ces fonctions via le module global `pdf` (également disponible sous le nom `$pdf`; référence complète dans [Documentation d'AutoJs6 > PDF](https://docs.autojs6.com/#/pdf))",
+  "p_script_api_intro": "Les scripts AutoJs6 utilisent ces fonctions via le module global `pdf` (également disponible sous le nom `$pdf`; référence complète dans [Documentation d'AutoJs6 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf))",
   "p_script_api_node": "Dans Node.js et Bun, les méthodes de même nom renvoient des Promises (Bun les utilise via `host.pdf`)",
   "api_points": [
     "Les méthodes pratiques comme `pdf.info` / `pdf.text` / `pdf.render` / `pdf.merge` / `pdf.split` / `pdf.fromImages` ouvrent et ferment le document à chaque appel; `pdf.open(path, options)` renvoie un `PdfDocument` qui partage une seule ouverture entre plusieurs opérations, avec au plus 8 documents ouverts par script.",
@@ -189,5 +189,5 @@
       "a": "Sous Android 14 et versions antérieures, la visionneuse intégrée n'affiche les valeurs saisies qu'après aplatissement; les autres applications PDF ne sont pas concernées. Pour les voir dans la visionneuse, choisissez \"Aplatir les champs\" lors du remplissage."
     }
   ],
-  "instruction_p_more": "La référence complète des scripts se trouve dans [Documentation AutoJs6 > PDF](https://docs.autojs6.com/#/pdf), et les autres informations sur la [page du projet]({{ repo_url }})."
+  "instruction_p_more": "La référence complète des scripts se trouve dans [Documentation AutoJs6 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf), et les autres informations sur la [page du projet]({{ repo_url }})."
 }

@@ -115,7 +115,7 @@
 
 ******
 
-Скрипты AutoJs6 используют эти возможности через глобальный модуль `pdf` (также доступен как `$pdf`; полное описание: [Документация AutoJs6 > PDF](https://docs.autojs6.com/#/pdf)):
+Скрипты AutoJs6 используют эти возможности через глобальный модуль `pdf` (также доступен как `$pdf`; полное описание: [Документация AutoJs6 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf)):
 
 ```javascript
 let info = pdf.info("./book.pdf");

@@ -67,4 +67,4 @@ pdf.merge(["./a.pdf", "./b.pdf"], "./ab.pdf");
 
 在 Android 14 及以下的系统上, 内置查看器只有拼合后才会显示填写的值, 其他 PDF 应用不受影响. 需要在查看器中查看时, 填写时选择 "拼合字段".
 
-完整的脚本说明见 [AutoJs6 文档 > PDF](https://docs.autojs6.com/#/pdf), 其他信息见 [项目主页](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF).
+完整的脚本说明见 [AutoJs6 文档 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf), 其他信息见 [项目主页](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF).

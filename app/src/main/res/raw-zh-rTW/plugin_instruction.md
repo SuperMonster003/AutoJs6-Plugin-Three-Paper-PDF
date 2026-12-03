@@ -67,4 +67,4 @@ pdf.merge(["./a.pdf", "./b.pdf"], "./ab.pdf");
 
 在 Android 14 及更早版本上, 內建檢視器只有平面化後才會顯示填寫的值, 其他 PDF 應用程式不受影響. 需要在檢視器中查看時, 填寫時選擇 "平面化欄位".
 
-完整的指令碼說明見 [AutoJs6 文件 > PDF](https://docs.autojs6.com/#/pdf), 其他資訊見 [專案主頁](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF).
+完整的指令碼說明見 [AutoJs6 文件 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf), 其他資訊見 [專案主頁](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF).

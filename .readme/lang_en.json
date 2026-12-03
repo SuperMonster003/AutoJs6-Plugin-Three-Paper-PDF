@@ -77,7 +77,7 @@
   "text_matrix_explorer_label": "AutoJs6 file manager menu",
   "text_matrix_explorer_v1_0": "6 actions",
   "text_matrix_explorer_v1_1": "9 actions (plus compress, add watermark, make searchable PDF)",
-  "p_script_api_intro": "AutoJs6 scripts use these features through the global module `pdf` (also available as `$pdf`; see [AutoJs6 documentation > PDF](https://docs.autojs6.com/#/pdf) for the full reference)",
+  "p_script_api_intro": "AutoJs6 scripts use these features through the global module `pdf` (also available as `$pdf`; see [AutoJs6 documentation > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf) for the full reference)",
   "p_script_api_node": "In Node.js and Bun, the methods of the same names return Promises (Bun uses them through `host.pdf`)",
   "api_points": [
     "Convenience methods such as `pdf.info` / `pdf.text` / `pdf.render` / `pdf.merge` / `pdf.split` / `pdf.fromImages` open and close the document on each call; `pdf.open(path, options)` returns a `PdfDocument` that shares one opening across several operations, with at most 8 documents open per script.",
@@ -189,5 +189,5 @@
       "a": "On Android 14 and earlier, the built-in viewer shows filled-in values only after flattening; other PDF apps show them either way. To see them in the viewer, choose \"Flatten fields\" when filling in."
     }
   ],
-  "instruction_p_more": "See [AutoJs6 docs > PDF](https://docs.autojs6.com/#/pdf) for the complete script reference and the [project page]({{ repo_url }}) for more information."
+  "instruction_p_more": "See [AutoJs6 docs > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf) for the complete script reference and the [project page]({{ repo_url }}) for more information."
 }

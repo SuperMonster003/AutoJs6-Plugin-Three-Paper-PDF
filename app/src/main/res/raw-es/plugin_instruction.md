@@ -67,4 +67,4 @@ Si un archivo se eliminó o se movió, o se revocó su permiso de acceso, al toc
 
 En Android 14 y versiones anteriores, el visor integrado solo muestra los valores introducidos después de acoplarlos; las demás aplicaciones de PDF no se ven afectadas. Para verlos en el visor, elija "Acoplar los campos" al rellenar.
 
-La referencia completa de scripts está en [Documentación de AutoJs6 > PDF](https://docs.autojs6.com/#/pdf), y el resto de la información en la [página del proyecto](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF).
+La referencia completa de scripts está en [Documentación de AutoJs6 > PDF](https://supermonster003.github.io/AutoJs6-Documentation/#/pdf), y el resto de la información en la [página del proyecto](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF).
