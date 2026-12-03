@@ -22,7 +22,7 @@
   "h3_license": "許可",
   "h3_links": "相關連結",
   "text_link_autojs6": "AutoJs6 項目",
-  "p_roadmap": "功能規劃, 設計決策與完成情況以可勾選清單維護在 ROADMAP.md 中. 未勾選條目表示規劃意向, 不代表目前版本能力.",
+  "p_roadmap": "功能規劃, 設計決策與完成情況以可勾選清單記錄在 ROADMAP.md 中. 未勾選的條目沒有實施.",
   "p_introduction_what": "3-Paper PDF 是 AutoJs6 的 PDF 插件, 也是不安裝 AutoJs6 也能單獨使用的 PDF 工具箱與檢視器. 它可以讀取 PDF 的資訊, 文字, 大綱與內嵌圖片, 把頁面渲染為圖片; 可以合併, 拆分, 抽取, 刪除, 重排與旋轉頁面; 可以把圖片, 文字或 HTML 生成為 PDF, 並為文件加密或解密. 1.1.0 起還可以讀取與填寫表格, 加上水印, 頁碼與頁眉頁腳, 借助 OCR 插件生成可搜索 PDF, 壓縮檔案體積, 以及修改文件屬性與書籤.",
   "p_introduction_how": "處理在插件內以 Android 系統的 `PdfRenderer` 與純 Java 的 PDFBox-Android 完成, AutoJs6 主程式因此保持精簡. AutoJs6 腳本透過全域模組 `pdf` 使用這些功能, Node.js Runtime 與 Bun Runtime 插件中的腳本也可以使用; 腳本傳入的路徑由 AutoJs6 開啟後交給插件, 插件處理腳本檔案不需要儲存權限. 插件內置檢視器, 可以從啟動器, AutoJs6 的檔案管理器, 其他應用程式的 \"開啟方式\" 或腳本 (`pdf.view`) 開啟.",
   "p_status_note": "AutoJs6 腳本的 `pdf` 模組與檔案管理器入口需要 AutoJs6 {{ required_host_version_name }} (內部版本號 {{ required_host_version_code }}) 或更新版本, 較舊的 AutoJs6 會在插件中心把本插件顯示為不相容; 工具箱與檢視器不依賴 AutoJs6, 可以單獨使用.",

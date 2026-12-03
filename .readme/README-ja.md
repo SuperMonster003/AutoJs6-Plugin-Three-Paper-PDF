@@ -264,7 +264,7 @@ native libraries: libandroidx.graphics.path.so of Jetpack Compose only (arm64-v8
 
 ******
 
-計画, 設計上の決定, 進捗は ROADMAP.md のチェックリストで管理しています. 未チェックの項目は計画であり, 現在のバージョンの機能ではありません.
+計画, 設計上の決定, 進捗は ROADMAP.md のチェックリストに記録しています. 未チェックの項目は実装されていません.
 
 - [ROADMAP.md を見る](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/blob/master/ROADMAP.md)
 

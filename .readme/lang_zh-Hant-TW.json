@@ -22,7 +22,7 @@
   "h3_license": "授權",
   "h3_links": "相關連結",
   "text_link_autojs6": "AutoJs6 專案",
-  "p_roadmap": "功能規劃, 設計決策與完成情況以可勾選清單維護在 ROADMAP.md 中. 未勾選的項目表示規劃意向, 不代表目前版本的能力.",
+  "p_roadmap": "功能規劃, 設計決策與完成情況以可勾選清單記錄在 ROADMAP.md 中. 未勾選的項目沒有實作.",
   "p_introduction_what": "3-Paper PDF 是 AutoJs6 的 PDF 外掛, 也是不安裝 AutoJs6 也能單獨使用的 PDF 工具箱與檢視器. 它可以讀取 PDF 的資訊, 文字, 大綱與內嵌圖片, 將頁面算繪為圖片; 可以合併, 分割, 擷取, 刪除, 重排與旋轉頁面; 可以將圖片, 文字或 HTML 產生為 PDF, 並為文件加密或解密. 1.1.0 起還可以讀取與填寫表單, 加上浮水印, 頁碼與頁首頁尾, 藉助 OCR 外掛產生可搜尋 PDF, 壓縮檔案大小, 以及修改文件屬性與書籤.",
   "p_introduction_how": "處理在外掛內以 Android 系統的 `PdfRenderer` 與純 Java 的 PDFBox-Android 完成, AutoJs6 主程式因此保持精簡. AutoJs6 指令碼透過全域模組 `pdf` 使用這些功能, Node.js Runtime 與 Bun Runtime 外掛中的指令碼也可以使用; 指令碼傳入的路徑由 AutoJs6 開啟後交給外掛, 外掛處理指令碼檔案不需要儲存權限. 外掛內建檢視器, 可以從啟動器, AutoJs6 的檔案管理員, 其他應用程式的 \"開啟方式\" 或指令碼 (`pdf.view`) 開啟.",
   "p_status_note": "AutoJs6 指令碼的 `pdf` 模組與檔案管理員入口需要 AutoJs6 {{ required_host_version_name }} (內部版本號 {{ required_host_version_code }}) 或更新版本, 較舊的 AutoJs6 會在外掛中心將本外掛顯示為不相容; 工具箱與檢視器不依賴 AutoJs6, 可以單獨使用.",
