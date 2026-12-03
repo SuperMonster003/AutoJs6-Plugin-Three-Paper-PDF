@@ -279,6 +279,7 @@ native libraries: libandroidx.graphics.path.so of Jetpack Compose only (arm64-v8
 _2026/12/03_
 
 - `修正` プラグインが AutoJs6 に従い, AutoJs6 のナイトモードがシステムに従う設定の場合, システムの明暗を切り替えた後の最初のコールドスタートで, 起動画面が切り替え前の明暗で表示され, 開いた後に正しい外観へ切り替わっていました. 現在は起動画面もシステムに合わせて変わります (Android 12 以降)
+- `改善` autojs6.com へのリンクを GitHub 上のアドレスに変更 (このドメインは 2027 年 3 月で期限切れ)
 
 #### v1.1.1
 

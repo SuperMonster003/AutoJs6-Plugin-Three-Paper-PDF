@@ -279,6 +279,7 @@ native libraries: libandroidx.graphics.path.so of Jetpack Compose only (arm64-v8
 _2026/12/03_
 
 - `修复` 插件跟随 AutoJs6, 而 AutoJs6 的夜间模式设为跟随系统时, 系统切换深浅色之后的第一次冷启动, 启动画面仍按切换前的深浅色显示, 打开后再跳成正确的外观. 现在启动画面随系统一起改变 (Android 12 及以上)
+- `优化` 指向 autojs6.com 的链接改为 GitHub 上的地址 (该域名将于 2027 年 3 月到期)
 
 #### v1.1.1
 
