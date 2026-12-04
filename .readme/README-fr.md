@@ -276,7 +276,7 @@ Les plans, décisions de conception et l'avancement sont consignés sous forme d
 
 #### v1.1.2
 
-_2026/12/03_
+_2026/12/05_
 
 - `Correctif` Lorsque le plugin suit AutoJs6 et que le mode nuit d'AutoJs6 est réglé pour suivre le système, le premier démarrage à froid après un passage du système entre clair et sombre affichait encore l'écran de démarrage dans l'ancien mode, puis basculait vers la bonne apparence. L'écran de démarrage change désormais avec le système (Android 12 et versions ultérieures)
 - `Amélioration` Remplacement des liens vers autojs6.com par leurs adresses GitHub (ce domaine expire en mars 2027)

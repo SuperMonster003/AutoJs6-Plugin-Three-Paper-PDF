@@ -6,7 +6,7 @@
   "changelog_label_dependency": "依赖",
   "$data": {
     "v1.1.2": {
-      "released_date": "2026/12/03",
+      "released_date": "2026/12/05",
       "fix": [
         "插件跟随 AutoJs6, 而 AutoJs6 的夜间模式设为跟随系统时, 系统切换深浅色之后的第一次冷启动, 启动画面仍按切换前的深浅色显示, 打开后再跳成正确的外观. 现在启动画面随系统一起改变 (Android 12 及以上)"
       ],

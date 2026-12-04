@@ -276,7 +276,7 @@ Los planes, las decisiones de diseño y el progreso se registran como lista de v
 
 #### v1.1.2
 
-_2026/12/03_
+_2026/12/05_
 
 - `Corrección` Cuando el complemento sigue a AutoJs6 y el modo nocturno de AutoJs6 está configurado para seguir al sistema, el primer arranque en frío después de que el sistema cambiara entre claro y oscuro todavía mostraba la pantalla de inicio con el modo anterior y luego saltaba a la apariencia correcta. Ahora la pantalla de inicio cambia con el sistema (Android 12 y posteriores)
 - `Mejora` Se reemplazaron los enlaces a autojs6.com por sus direcciones en GitHub (el dominio caduca en marzo de 2027)

@@ -276,7 +276,7 @@ Plans, design decisions and progress are recorded as a checklist in ROADMAP.md. 
 
 #### v1.1.2
 
-_2026/12/03_
+_2026/12/05_
 
 - `Fix` When the plugin follows AutoJs6 and AutoJs6's night mode is set to follow the system, the first cold start after the system switched between light and dark still drew the splash screen in the previous night mode and then jumped to the right appearance. The splash screen now changes with the system (Android 12 and later)
 - `Improvement` Updated the links to autojs6.com to their GitHub addresses (the domain expires in March 2027)
